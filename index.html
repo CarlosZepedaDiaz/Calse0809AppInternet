@@ -1,0 +1,1535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo Web con JavaScript - Presentación</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Slide 1: Título -->
+        <div class="slide active" data-slide="1">
+            <div class="slide-content">
+                <h1 class="main-title">Desarrollo Web con JavaScript</h1>
+                <h2 class="subtitle">Frontend & Backend con el mismo lenguaje</h2>
+                <div class="tech-icons">
+                    <i class="fab fa-js-square"></i>
+                    <i class="fab fa-node-js"></i>
+                    <i class="fab fa-react"></i>
+                </div>
+                <p class="presenter">Presentación sobre el stack completo JavaScript</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Introducción -->
+        <div class="slide" data-slide="2">
+            <div class="slide-content">
+                <h1>¿Por qué JavaScript en todo el stack?</h1>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Un solo lenguaje</h3>
+                        <p>Desarrolla frontend y backend con JavaScript</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Equipo unificado</h3>
+                        <p>Los desarrolladores pueden trabajar en ambos lados</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-rocket"></i>
+                        <h3>Desarrollo rápido</h3>
+                        <p>Reutilización de código y conocimientos</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-globe"></i>
+                        <h3>Ecosistema amplio</h3>
+                        <p>NPM con millones de paquetes disponibles</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Introducción al Frontend JavaScript -->
+        <div class="slide" data-slide="3">
+            <div class="slide-content">
+                <h1>🎨 Frontend JavaScript - Introducción</h1>
+                <div class="intro-content">
+                    <h2>¿Qué es el Frontend?</h2>
+                    <p class="large-text">El frontend es la parte de una aplicación web que interactúa directamente con el usuario. Es todo lo que ves y con lo que interactúas en tu navegador.</p>
+                    
+                    <div class="concept-grid">
+                        <div class="concept-card">
+                            <h3>🖼️ Interfaz de Usuario (UI)</h3>
+                            <p>Elementos visuales como botones, formularios, menús y layouts que permiten la interacción.</p>
+                        </div>
+                        <div class="concept-card">
+                            <h3>⚡ Experiencia de Usuario (UX)</h3>
+                            <p>Cómo se siente y funciona la aplicación desde la perspectiva del usuario final.</p>
+                        </div>
+                        <div class="concept-card">
+                            <h3>🔄 Interactividad</h3>
+                            <p>Respuestas dinámicas a las acciones del usuario mediante JavaScript.</p>
+                        </div>
+                        <div class="concept-card">
+                            <h3>📱 Responsividad</h3>
+                            <p>Adaptación automática a diferentes tamaños de pantalla y dispositivos.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-evolution">
+                        <h3>Evolución del Frontend</h3>
+                        <p><strong>HTML estático</strong> → <strong>CSS dinámico</strong> → <strong>JavaScript interactivo</strong> → <strong>Frameworks modernos</strong> → <strong>SPAs y PWAs</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: React - Framework Principal -->
+        <div class="slide" data-slide="4">
+            <div class="slide-content">
+                <h1>⚛️ React - El Rey del Frontend</h1>
+                <div class="framework-detail">
+                    <div class="framework-header">
+                        <h2>¿Qué es React?</h2>
+                        <p class="large-text">Una biblioteca de JavaScript desarrollada por Facebook para construir interfaces de usuario mediante componentes reutilizables.</p>
+                    </div>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <h3>🧩 Componentes</h3>
+                            <p>Piezas reutilizables de código que encapsulan lógica y presentación.</p>
+                            <div class="code-example">
+                                <code>function Button({ text, onClick }) {<br>&nbsp;&nbsp;return &lt;button onClick={onClick}&gt;{text}&lt;/button&gt;;<br>}</code>
+                            </div>
+                        </div>
+                        <div class="feature-card">
+                            <h3>🔄 Estado Reactivo</h3>
+                            <p>Los componentes se actualizan automáticamente cuando cambian los datos.</p>
+                            <div class="code-example">
+                                <code>const [count, setCount] = useState(0);<br>// La UI se actualiza automáticamente</code>
+                            </div>
+                        </div>
+                        <div class="feature-card">
+                            <h3>🌳 Virtual DOM</h3>
+                            <p>Representación en memoria del DOM real para optimizar las actualizaciones.</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>📦 Ecosistema Rico</h3>
+                            <p>Miles de librerías y herramientas: React Router, Redux, Material-UI, etc.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="advantages">
+                        <h3>Ventajas de React</h3>
+                        <ul>
+                            <li><strong>Reutilización:</strong> Componentes que se pueden usar en múltiples lugares</li>
+                            <li><strong>Performance:</strong> Virtual DOM optimiza las actualizaciones</li>
+                            <li><strong>Comunidad:</strong> Enorme ecosistema y soporte</li>
+                            <li><strong>Flexibilidad:</strong> Se integra fácilmente con otras tecnologías</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Angular y Vue.js -->
+        <div class="slide" data-slide="5">
+            <div class="slide-content">
+                <h1>🅰️ Angular & 💚 Vue.js</h1>
+                <div class="comparison-frameworks">
+                    <div class="framework-section">
+                        <h2>🅰️ Angular - Framework Completo</h2>
+                        <div class="framework-details">
+                            <p class="description">Framework completo desarrollado por Google con TypeScript como lenguaje principal.</p>
+                            
+                            <div class="characteristics">
+                                <h4>Características Principales:</h4>
+                                <ul>
+                                    <li><strong>TypeScript nativo:</strong> Tipado estático y mejor tooling</li>
+                                    <li><strong>Inyección de dependencias:</strong> Arquitectura modular y testeable</li>
+                                    <li><strong>CLI poderoso:</strong> Generación automática de código</li>
+                                    <li><strong>Two-way data binding:</strong> Sincronización automática de datos</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="use-cases">
+                                <h4>Ideal para:</h4>
+                                <p>Aplicaciones empresariales grandes, equipos grandes, proyectos que requieren estructura estricta.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="framework-section">
+                        <h2>💚 Vue.js - El Framework Progresivo</h2>
+                        <div class="framework-details">
+                            <p class="description">Framework progresivo que se puede adoptar gradualmente, conocido por su simplicidad y flexibilidad.</p>
+                            
+                            <div class="characteristics">
+                                <h4>Características Principales:</h4>
+                                <ul>
+                                    <li><strong>Curva de aprendizaje suave:</strong> Fácil de aprender y usar</li>
+                                    <li><strong>Plantillas intuitivas:</strong> Sintaxis similar a HTML</li>
+                                    <li><strong>Vuex para estado:</strong> Gestión centralizada del estado</li>
+                                    <li><strong>Vue CLI:</strong> Herramientas de desarrollo modernas</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="use-cases">
+                                <h4>Ideal para:</h4>
+                                <p>Proyectos de tamaño medio, equipos pequeños, migración gradual desde jQuery.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Introducción al Backend JavaScript -->
+        <div class="slide" data-slide="6">
+            <div class="slide-content">
+                <h1>🔧 Backend JavaScript - Introducción</h1>
+                <div class="backend-intro">
+                    <h2>¿Qué es el Backend?</h2>
+                    <p class="large-text">El backend es la parte del servidor que maneja la lógica de negocio, bases de datos, autenticación y APIs. Es el "cerebro" de tu aplicación.</p>
+                    
+                    <div class="backend-responsibilities">
+                        <h3>Responsabilidades del Backend</h3>
+                        <div class="responsibility-grid">
+                            <div class="responsibility-card">
+                                <h4>🗄️ Gestión de Datos</h4>
+                                <p>Almacenar, recuperar y manipular información en bases de datos de forma segura y eficiente.</p>
+                            </div>
+                            <div class="responsibility-card">
+                                <h4>🔐 Autenticación y Autorización</h4>
+                                <p>Verificar identidades de usuarios y controlar acceso a recursos según permisos.</p>
+                            </div>
+                            <div class="responsibility-card">
+                                <h4>🌐 APIs y Servicios</h4>
+                                <p>Crear endpoints que permiten la comunicación entre frontend y backend.</p>
+                            </div>
+                            <div class="responsibility-card">
+                                <h4>⚡ Lógica de Negocio</h4>
+                                <p>Implementar reglas y procesos específicos de la aplicación.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="why-javascript">
+                        <h3>¿Por qué JavaScript en el Backend?</h3>
+                        <ul class="advantages-list">
+                            <li><strong>Unificación del stack:</strong> Mismo lenguaje en frontend y backend</li>
+                            <li><strong>Ecosistema NPM:</strong> Millones de paquetes disponibles</li>
+                            <li><strong>Performance:</strong> V8 engine optimizado para alta velocidad</li>
+                            <li><strong>Asíncrono por naturaleza:</strong> Ideal para I/O intensivo</li>
+                            <li><strong>Comunidad activa:</strong> Constante evolución y soporte</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Node.js - El Runtime -->
+        <div class="slide" data-slide="7">
+            <div class="slide-content">
+                <h1>🟢 Node.js - JavaScript en el Servidor</h1>
+                <div class="nodejs-detail">
+                    <div class="nodejs-header">
+                        <h2>¿Qué es Node.js?</h2>
+                        <p class="large-text">Un runtime de JavaScript construido sobre el motor V8 de Chrome que permite ejecutar JavaScript fuera del navegador.</p>
+                    </div>
+                    
+                    <div class="nodejs-features">
+                        <div class="feature-section">
+                            <h3>🔄 Event Loop</h3>
+                            <p>Arquitectura asíncrona no bloqueante que permite manejar miles de conexiones concurrentes.</p>
+                            <div class="code-example">
+                                <code>// Operación asíncrona no bloqueante<br>fs.readFile('archivo.txt', (err, data) => {<br>&nbsp;&nbsp;console.log('Archivo leído');<br>});<br>console.log('Esta línea se ejecuta inmediatamente');</code>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-section">
+                            <h3>📦 NPM (Node Package Manager)</h3>
+                            <p>El registro de paquetes más grande del mundo con más de 1 millón de paquetes.</p>
+                            <div class="npm-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">1M+</span>
+                                    <span class="stat-label">Paquetes</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">15B+</span>
+                                    <span class="stat-label">Descargas/semana</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-section">
+                            <h3>⚡ Performance</h3>
+                            <p>Optimizado para aplicaciones I/O intensivas como APIs REST, aplicaciones en tiempo real y microservicios.</p>
+                            <ul>
+                                <li>Single-threaded con event loop</li>
+                                <li>Ideal para aplicaciones con muchas conexiones</li>
+                                <li>Bajo consumo de memoria</li>
+                                <li>Startup rápido</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Express.js y Frameworks -->
+        <div class="slide" data-slide="8">
+            <div class="slide-content">
+                <h1>⚡ Express.js y Frameworks Backend</h1>
+                <div class="frameworks-comparison">
+                    <div class="framework-highlight">
+                        <h2>⚡ Express.js - El Estándar</h2>
+                        <p class="description">Framework web minimalista y flexible que se ha convertido en el estándar de facto para aplicaciones Node.js.</p>
+                        
+                        <div class="express-features">
+                            <div class="feature-item">
+                                <h4>🛣️ Routing Flexible</h4>
+                                <div class="code-example">
+                                    <code>app.get('/users/:id', (req, res) => {<br>&nbsp;&nbsp;const userId = req.params.id;<br>&nbsp;&nbsp;res.json({ user: userId });<br>});</code>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <h4>🔧 Middleware</h4>
+                                <div class="code-example">
+                                    <code>app.use(express.json());<br>app.use(cors());<br>app.use('/api', authMiddleware);</code>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="other-frameworks">
+                        <h3>Otros Frameworks Populares</h3>
+                        <div class="frameworks-grid">
+                            <div class="framework-card">
+                                <h4>🚀 Fastify</h4>
+                                <p><strong>Ventaja:</strong> Hasta 2x más rápido que Express</p>
+                                <p><strong>Ideal para:</strong> APIs de alto rendimiento</p>
+                            </div>
+                            <div class="framework-card">
+                                <h4>🏗️ NestJS</h4>
+                                <p><strong>Ventaja:</strong> Arquitectura escalable con TypeScript</p>
+                                <p><strong>Ideal para:</strong> Aplicaciones empresariales</p>
+                            </div>
+                            <div class="framework-card">
+                                <h4>🌿 Koa.js</h4>
+                                <p><strong>Ventaja:</strong> Async/await nativo, más moderno</p>
+                                <p><strong>Ideal para:</strong> Aplicaciones modernas con ES6+</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Stack MEAN -->
+        <div class="slide" data-slide="9">
+            <div class="slide-content">
+                <div class="stack-detail">
+                    <div class="stack-header">
+                        <h1>Stack MEAN</h1>
+                        <p class="large-text">MongoDB + Express.js + Angular + Node.js</p>
+                    </div>
+                    
+                    <div class="stack-components">
+                        <div class="component-card">
+                            <h3>🍃 MongoDB</h3>
+                            <p><strong>Base de datos NoSQL</strong></p>
+                            <p>Almacena datos en formato JSON (BSON), ideal para aplicaciones que manejan datos no estructurados</p>
+                        </div>
+                        
+                        <div class="component-card">
+                            <h3>⚡ Express.js</h3>
+                            <p><strong>Framework de backend</strong></p>
+                            <p>Maneja rutas, middleware y APIs REST de forma eficiente</p>
+                        </div>
+                        
+                        <div class="component-card">
+                            <h3>🅰️ Angular</h3>
+                            <p><strong>Framework de frontend</strong></p>
+                            <p>Aplicaciones SPA robustas con TypeScript y arquitectura MVC</p>
+                        </div>
+                        
+                        <div class="component-card">
+                            <h3>🟢 Node.js</h3>
+                            <p><strong>Runtime de JavaScript</strong></p>
+                            <p>Ejecuta JavaScript en el servidor, unificando el lenguaje</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stack-advantages">
+                        <h3>Ventajas del Stack MEAN</h3>
+                        <ul class="advantages-list">
+                            <li>✅ Un solo lenguaje: JavaScript en todo el stack</li>
+                            <li>✅ Desarrollo full-stack más eficiente</li>
+                            <li>✅ Ecosistema NPM compartido</li>
+                            <li>✅ Ideal para aplicaciones en tiempo real</li>
+                            <li>✅ Escalabilidad horizontal con MongoDB</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Stack MERN -->
+        <div class="slide" data-slide="10">
+            <div class="slide-content">
+                <div class="stack-detail">
+                    <div class="stack-header">
+                        <h1>Stack MERN</h1>
+                        <p class="large-text">MongoDB + Express.js + React + Node.js</p>
+                    </div>
+                    
+                    <div class="mern-comparison">
+                        <div class="comparison-section">
+                            <h3>🔄 Diferencia Principal con MEAN</h3>
+                            <div class="difference-cards">
+                                <div class="diff-card">
+                                    <h4>MEAN usa Angular</h4>
+                                    <p>Framework completo con estructura opinionada</p>
+                                    <p>TypeScript por defecto</p>
+                                    <p>Ideal para aplicaciones empresariales</p>
+                                </div>
+                                <div class="diff-card">
+                                    <h4>MERN usa React</h4>
+                                    <p>Librería de UI más flexible</p>
+                                    <p>JavaScript/JSX</p>
+                                    <p>Mayor libertad de arquitectura</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mern-benefits">
+                            <h3>Beneficios de MERN</h3>
+                            <div class="benefits-grid">
+                                <div class="benefit-item">
+                                    <h4>🚀 Flexibilidad</h4>
+                                    <p>React permite más opciones de diseño y arquitectura</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <h4>📱 Componentes Reutilizables</h4>
+                                    <p>Ecosistema de componentes muy amplio</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <h4>⚡ Performance</h4>
+                                    <p>Virtual DOM optimiza las actualizaciones</p>
+                                </div>
+                                <div class="benefit-item">
+                                    <h4>🔧 Herramientas</h4>
+                                    <p>Excelentes DevTools y debugging</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="use-case">
+                        <h3>💡 Ideal para:</h3>
+                        <p>Startups, aplicaciones SPA dinámicas, dashboards interactivos, aplicaciones de comercio electrónico</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Stack LAMP -->
+        <div class="slide" data-slide="11">
+            <div class="slide-content">
+                <div class="stack-detail">
+                    <div class="stack-header">
+                        <h1>Stack LAMP</h1>
+                        <p class="large-text">Linux + Apache + MySQL + PHP</p>
+                        <p class="subtitle">El stack web más tradicional y estable</p>
+                    </div>
+                    
+                    <div class="lamp-components">
+                        <div class="component-detailed">
+                            <h3>🐧 Linux</h3>
+                            <p><strong>Sistema Operativo</strong></p>
+                            <p>Estable, seguro y gratuito. La base sólida del servidor</p>
+                            <div class="tech-details">
+                                <span>Distribuciones: Ubuntu, CentOS, Debian</span>
+                            </div>
+                        </div>
+                        
+                        <div class="component-detailed">
+                            <h3>🌐 Apache</h3>
+                            <p><strong>Servidor Web</strong></p>
+                            <p>Servidor HTTP maduro con amplia documentación</p>
+                            <div class="tech-details">
+                                <span>Módulos: mod_rewrite, mod_ssl, mod_php</span>
+                            </div>
+                        </div>
+                        
+                        <div class="component-detailed">
+                            <h3>🗄️ MySQL</h3>
+                            <p><strong>Base de Datos Relacional</strong></p>
+                            <p>RDBMS confiable con SQL estándar</p>
+                            <div class="tech-details">
+                                <span>Características: ACID, transacciones, índices</span>
+                            </div>
+                        </div>
+                        
+                        <div class="component-detailed">
+                            <h3>🐘 PHP</h3>
+                            <p><strong>Lenguaje de Backend</strong></p>
+                            <p>Diseñado específicamente para desarrollo web</p>
+                            <div class="tech-details">
+                                <span>Frameworks: Laravel, Symfony, CodeIgniter</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="lamp-legacy">
+                        <h3>🏛️ ¿Por qué sigue siendo relevante?</h3>
+                        <div class="legacy-reasons">
+                            <div class="reason-item">
+                                <h4>Madurez</h4>
+                                <p>Más de 25 años de desarrollo y optimización</p>
+                            </div>
+                            <div class="reason-item">
+                                <h4>Hosting</h4>
+                                <p>Disponible en prácticamente cualquier proveedor</p>
+                            </div>
+                            <div class="reason-item">
+                                <h4>Costo</h4>
+                                <p>Solución muy económica para proyectos pequeños</p>
+                            </div>
+                            <div class="reason-item">
+                                <h4>CMS</h4>
+                                <p>WordPress, Drupal, Joomla funcionan perfectamente</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 12: Stack Django -->
+        <div class="slide" data-slide="12">
+            <div class="slide-content">
+                <div class="stack-detail">
+                    <div class="stack-header">
+                        <h1>Stack Django</h1>
+                        <p class="large-text">Python + Django + PostgreSQL</p>
+                        <p class="subtitle">"The web framework for perfectionists with deadlines"</p>
+                    </div>
+                    
+                    <div class="django-philosophy">
+                        <h3>🎯 Filosofía de Django</h3>
+                        <div class="philosophy-grid">
+                            <div class="philosophy-card">
+                                <h4>DRY</h4>
+                                <p>Don't Repeat Yourself - Evita la duplicación de código</p>
+                            </div>
+                            <div class="philosophy-card">
+                                <h4>Convention over Configuration</h4>
+                                <p>Convenciones inteligentes reducen decisiones</p>
+                            </div>
+                            <div class="philosophy-card">
+                                <h4>Batteries Included</h4>
+                                <p>Todo lo necesario incluido desde el inicio</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="django-features">
+                        <h3>🔧 Características Principales</h3>
+                        <div class="features-showcase">
+                            <div class="feature-highlight">
+                                <h4>🔐 Admin Interface</h4>
+                                <p>Panel de administración automático y personalizable</p>
+                                <div class="code-snippet">
+                                    <code>python manage.py createsuperuser</code>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-highlight">
+                                <h4>🗃️ ORM Potente</h4>
+                                <p>Mapeo objeto-relacional intuitivo</p>
+                                <div class="code-snippet">
+                                    <code>User.objects.filter(is_active=True)</code>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-highlight">
+                                <h4>🛡️ Seguridad</h4>
+                                <p>Protección contra CSRF, XSS, SQL injection</p>
+                            </div>
+                            
+                            <div class="feature-highlight">
+                                <h4>🌐 Internacionalización</h4>
+                                <p>Soporte nativo para múltiples idiomas</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="django-ecosystem">
+                        <h3>🌟 Casos de Uso Ideales</h3>
+                        <p class="use-cases-text">
+                            <strong>Aplicaciones web complejas:</strong> Instagram, Pinterest, Mozilla, NASA<br>
+                            <strong>APIs REST:</strong> Django REST Framework<br>
+                            <strong>CMS y blogs:</strong> Wagtail, Django CMS<br>
+                            <strong>Aplicaciones científicas:</strong> Análisis de datos con pandas/numpy
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 13: Herramientas y Frameworks -->
+        <div class="slide" data-slide="13">
+            <div class="slide-content">
+                <h1>Herramientas del Ecosistema</h1>
+                <div class="tools-grid">
+                    <div class="tool-category">
+                        <h3>Build Tools</h3>
+                        <div class="tools">
+                            <span class="tool">Webpack</span>
+                            <span class="tool">Vite</span>
+                            <span class="tool">Parcel</span>
+                        </div>
+                    </div>
+                    <div class="tool-category">
+                        <h3>Testing</h3>
+                        <div class="tools">
+                            <span class="tool">Jest</span>
+                            <span class="tool">Cypress</span>
+                            <span class="tool">Mocha</span>
+                        </div>
+                    </div>
+                    <div class="tool-category">
+                        <h3>Deployment</h3>
+                        <div class="tools">
+                            <span class="tool">Vercel</span>
+                            <span class="tool">Netlify</span>
+                            <span class="tool">Heroku</span>
+                        </div>
+                    </div>
+                    <div class="tool-category">
+                        <h3>Database</h3>
+                        <div class="tools">
+                            <span class="tool">MongoDB</span>
+                            <span class="tool">PostgreSQL</span>
+                            <span class="tool">Redis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 14: Arquitectura Full Stack -->
+        <div class="slide" data-slide="14">
+            <div class="slide-content">
+                <h1>Arquitectura Full Stack JavaScript</h1>
+                <div class="architecture-diagram">
+                    <div class="layer frontend-layer">
+                        <h3>Frontend</h3>
+                        <p>React/Vue/Angular + JavaScript</p>
+                        <div class="tech-badges">
+                            <span class="badge">HTML5</span>
+                            <span class="badge">CSS3</span>
+                            <span class="badge">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="layer api-layer">
+                        <h3>API Layer</h3>
+                        <p>REST/GraphQL APIs</p>
+                        <div class="tech-badges">
+                            <span class="badge">Express.js</span>
+                            <span class="badge">Fastify</span>
+                        </div>
+                    </div>
+                    <div class="layer backend-layer">
+                        <h3>Backend</h3>
+                        <p>Node.js + Express</p>
+                        <div class="tech-badges">
+                            <span class="badge">Node.js</span>
+                            <span class="badge">TypeScript</span>
+                        </div>
+                    </div>
+                    <div class="layer database-layer">
+                        <h3>Database</h3>
+                        <p>MongoDB/PostgreSQL</p>
+                        <div class="tech-badges">
+                            <span class="badge">MongoDB</span>
+                            <span class="badge">Mongoose</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 15: Otros Stacks de Desarrollo -->
+        <div class="slide" data-slide="15">
+            <div class="slide-content">
+                <h1>Otros Stacks de Desarrollo Web</h1>
+                <div class="stacks-comparison">
+                    <div class="stack-card">
+                        <div class="stack-header">
+                            <h3>LAMP Stack</h3>
+                            <div class="stack-diagram">
+                                <svg width="200" height="120" viewBox="0 0 200 120">
+                                    <rect x="10" y="90" width="180" height="20" fill="#E74C3C" rx="5"/>
+                                    <text x="100" y="105" text-anchor="middle" fill="white" font-size="12">Linux</text>
+                                    <rect x="10" y="65" width="180" height="20" fill="#3498DB" rx="5"/>
+                                    <text x="100" y="80" text-anchor="middle" fill="white" font-size="12">Apache</text>
+                                    <rect x="10" y="40" width="180" height="20" fill="#F39C12" rx="5"/>
+                                    <text x="100" y="55" text-anchor="middle" fill="white" font-size="12">MySQL</text>
+                                    <rect x="10" y="15" width="180" height="20" fill="#8E44AD" rx="5"/>
+                                    <text x="100" y="30" text-anchor="middle" fill="white" font-size="12">PHP</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="stack-features">
+                            <li>Tradicional y estable</li>
+                            <li>Amplia documentación</li>
+                            <li>Hosting económico</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="stack-card">
+                        <div class="stack-header">
+                            <h3>MEAN Stack</h3>
+                            <div class="stack-diagram">
+                                <svg width="200" height="120" viewBox="0 0 200 120">
+                                    <rect x="10" y="90" width="180" height="20" fill="#4DB33D" rx="5"/>
+                                    <text x="100" y="105" text-anchor="middle" fill="white" font-size="12">MongoDB</text>
+                                    <rect x="10" y="65" width="180" height="20" fill="#68217A" rx="5"/>
+                                    <text x="100" y="80" text-anchor="middle" fill="white" font-size="12">Express.js</text>
+                                    <rect x="10" y="40" width="180" height="20" fill="#DD0031" rx="5"/>
+                                    <text x="100" y="55" text-anchor="middle" fill="white" font-size="12">Angular</text>
+                                    <rect x="10" y="15" width="180" height="20" fill="#339933" rx="5"/>
+                                    <text x="100" y="30" text-anchor="middle" fill="white" font-size="12">Node.js</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="stack-features">
+                            <li>100% JavaScript</li>
+                            <li>JSON en toda la pila</li>
+                            <li>Desarrollo ágil</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="stack-card">
+                        <div class="stack-header">
+                            <h3>Django + React</h3>
+                            <div class="stack-diagram">
+                                <svg width="200" height="120" viewBox="0 0 200 120">
+                                    <rect x="10" y="90" width="180" height="20" fill="#336791" rx="5"/>
+                                    <text x="100" y="105" text-anchor="middle" fill="white" font-size="12">PostgreSQL</text>
+                                    <rect x="10" y="65" width="180" height="20" fill="#092E20" rx="5"/>
+                                    <text x="100" y="80" text-anchor="middle" fill="white" font-size="12">Django</text>
+                                    <rect x="10" y="40" width="180" height="20" fill="#61DAFB" rx="5"/>
+                                    <text x="100" y="55" text-anchor="middle" fill="black" font-size="12">React</text>
+                                    <rect x="10" y="15" width="180" height="20" fill="#3776AB" rx="5"/>
+                                    <text x="100" y="30" text-anchor="middle" fill="white" font-size="12">Python</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="stack-features">
+                            <li>Python robusto</li>
+                            <li>ORM avanzado</li>
+                            <li>Seguridad integrada</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="stack-card">
+                        <div class="stack-header">
+                            <h3>.NET Core + Angular</h3>
+                            <div class="stack-diagram">
+                                <svg width="200" height="120" viewBox="0 0 200 120">
+                                    <rect x="10" y="90" width="180" height="20" fill="#CC2927" rx="5"/>
+                                    <text x="100" y="105" text-anchor="middle" fill="white" font-size="12">SQL Server</text>
+                                    <rect x="10" y="65" width="180" height="20" fill="#512BD4" rx="5"/>
+                                    <text x="100" y="80" text-anchor="middle" fill="white" font-size="12">.NET Core</text>
+                                    <rect x="10" y="40" width="180" height="20" fill="#DD0031" rx="5"/>
+                                    <text x="100" y="55" text-anchor="middle" fill="white" font-size="12">Angular</text>
+                                    <rect x="10" y="15" width="180" height="20" fill="#239120" rx="5"/>
+                                    <text x="100" y="30" text-anchor="middle" fill="white" font-size="12">C#</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <ul class="stack-features">
+                            <li>Tipado fuerte</li>
+                            <li>Ecosistema Microsoft</li>
+                            <li>Alto rendimiento</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 16: Comparativa de Performance -->
+        <div class="slide" data-slide="16">
+            <div class="slide-content">
+                <h1>Comparativa de Performance</h1>
+                <div class="performance-metrics">
+                    <div class="metric-card">
+                        <h3>🚀 Velocidad de Carga</h3>
+                        <div class="performance-bars">
+                            <div class="perf-item">
+                                <span>JavaScript (SPA)</span>
+                                <div class="perf-bar"><div class="perf-fill js" style="width: 85%">85%</div></div>
+                            </div>
+                            <div class="perf-item">
+                                <span>LAMP</span>
+                                <div class="perf-bar"><div class="perf-fill lamp" style="width: 70%">70%</div></div>
+                            </div>
+                            <div class="perf-item">
+                                <span>Django</span>
+                                <div class="perf-bar"><div class="perf-fill django" style="width: 75%">75%</div></div>
+                            </div>
+                            <div class="perf-item">
+                                <span>.NET Core</span>
+                                <div class="perf-bar"><div class="perf-fill dotnet" style="width: 90%">90%</div></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <h3>⚡ Tiempo de Respuesta</h3>
+                        <div class="response-times">
+                            <div class="time-item">
+                                <span class="stack-name">Node.js + Express</span>
+                                <span class="time-value">~50ms</span>
+                            </div>
+                            <div class="time-item">
+                                <span class="stack-name">PHP + Apache</span>
+                                <span class="time-value">~120ms</span>
+                            </div>
+                            <div class="time-item">
+                                <span class="stack-name">Python + Django</span>
+                                <span class="time-value">~80ms</span>
+                            </div>
+                            <div class="time-item">
+                                <span class="stack-name">.NET Core</span>
+                                <span class="time-value">~30ms</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <h3>📊 Escalabilidad</h3>
+                        <div class="scalability-chart">
+                            <div class="scale-item">
+                                <div class="scale-icon">👥</div>
+                                <h4>Usuarios Concurrentes</h4>
+                                <p><strong>Node.js:</strong> 10,000+ (Event Loop)</p>
+                                <p><strong>PHP:</strong> 1,000-5,000 (Threads)</p>
+                                <p><strong>Python:</strong> 2,000-8,000 (Async)</p>
+                                <p><strong>.NET:</strong> 15,000+ (Async/Await)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="performance-notes">
+                    <div class="note-item">
+                        <i class="fas fa-info-circle"></i>
+                        <p><strong>Nota:</strong> Los valores pueden variar según la configuración del servidor y la complejidad de la aplicación</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 17: Arquitectura Frontend Detallada -->
+        <div class="slide" data-slide="17">
+            <div class="slide-content">
+                <h1>Arquitectura Frontend: Capa de Presentación</h1>
+                <div class="frontend-architecture">
+                    <div class="arch-section">
+                        <h3>🎨 Componentes de UI</h3>
+                        <div class="component-flow">
+                            <div class="component-box">
+                                <h4>React Components</h4>
+                                <div class="code-snippet">
+                                    <code>
+                                        function UserCard({ user }) {<br>
+                                        &nbsp;&nbsp;return (<br>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;div className="card"&gt;<br>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;{user.name}&lt;/h3&gt;<br>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;{user.email}&lt;/p&gt;<br>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;<br>
+                                        &nbsp;&nbsp;);<br>
+                                        }
+                                    </code>
+                                </div>
+                            </div>
+                            
+                            <div class="component-box">
+                                <h4>State Management</h4>
+                                <div class="state-options">
+                                    <div class="state-item">
+                                        <span class="state-name">useState</span>
+                                        <span class="state-desc">Estado local</span>
+                                    </div>
+                                    <div class="state-item">
+                                        <span class="state-name">Redux</span>
+                                        <span class="state-desc">Estado global</span>
+                                    </div>
+                                    <div class="state-item">
+                                        <span class="state-name">Context API</span>
+                                        <span class="state-desc">Estado compartido</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-section">
+                        <h3>🔄 Flujo de Datos Frontend</h3>
+                        <div class="data-flow-diagram">
+                            <svg width="100%" height="200" viewBox="0 0 600 200">
+                                <!-- User Interaction -->
+                                <rect x="20" y="20" width="100" height="40" fill="#FF6B6B" rx="5"/>
+                                <text x="70" y="45" text-anchor="middle" fill="white" font-size="12">User Action</text>
+                                
+                                <!-- Event Handler -->
+                                <rect x="160" y="20" width="100" height="40" fill="#4ECDC4" rx="5"/>
+                                <text x="210" y="45" text-anchor="middle" fill="white" font-size="12">Event Handler</text>
+                                
+                                <!-- State Update -->
+                                <rect x="300" y="20" width="100" height="40" fill="#45B7D1" rx="5"/>
+                                <text x="350" y="45" text-anchor="middle" fill="white" font-size="12">State Update</text>
+                                
+                                <!-- Re-render -->
+                                <rect x="440" y="20" width="100" height="40" fill="#96CEB4" rx="5"/>
+                                <text x="490" y="45" text-anchor="middle" fill="white" font-size="12">Re-render</text>
+                                
+                                <!-- API Call -->
+                                <rect x="160" y="120" width="100" height="40" fill="#FECA57" rx="5"/>
+                                <text x="210" y="145" text-anchor="middle" fill="black" font-size="12">API Call</text>
+                                
+                                <!-- Backend -->
+                                <rect x="300" y="120" width="100" height="40" fill="#FF9FF3" rx="5"/>
+                                <text x="350" y="145" text-anchor="middle" fill="black" font-size="12">Backend</text>
+                                
+                                <!-- Arrows -->
+                                <defs>
+                                    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                                        <polygon points="0 0, 10 3.5, 0 7" fill="#333" />
+                                    </marker>
+                                </defs>
+                                
+                                <line x1="120" y1="40" x2="160" y2="40" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+                                <line x1="260" y1="40" x2="300" y2="40" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+                                <line x1="400" y1="40" x2="440" y2="40" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+                                <line x1="210" y1="60" x2="210" y2="120" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+                                <line x1="260" y1="140" x2="300" y2="140" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+                                <line x1="300" y1="160" x2="260" y2="160" stroke="#666" stroke-width="1" stroke-dasharray="5,5" marker-end="url(#arrow)"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-section">
+                        <h3>🛠️ Herramientas de Desarrollo</h3>
+                        <div class="dev-tools">
+                            <div class="tool-category">
+                                <h4>Build Tools</h4>
+                                <ul>
+                                    <li>Webpack / Vite</li>
+                                    <li>Babel (Transpilación)</li>
+                                    <li>ESLint (Linting)</li>
+                                </ul>
+                            </div>
+                            <div class="tool-category">
+                                <h4>Testing</h4>
+                                <ul>
+                                    <li>Jest (Unit Testing)</li>
+                                    <li>React Testing Library</li>
+                                    <li>Cypress (E2E)</li>
+                                </ul>
+                            </div>
+                            <div class="tool-category">
+                                <h4>Styling</h4>
+                                <ul>
+                                    <li>CSS Modules</li>
+                                    <li>Styled Components</li>
+                                    <li>Tailwind CSS</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 18: Arquitectura Backend Detallada -->
+        <div class="slide" data-slide="18">
+            <div class="slide-content">
+                <h1>Arquitectura Backend: Lógica de Negocio</h1>
+                <div class="backend-architecture">
+                    <div class="arch-layer">
+                        <h3>🌐 Capa de API (Express.js)</h3>
+                        <div class="api-details">
+                            <div class="api-section">
+                                <h4>Rutas y Middlewares</h4>
+                                <div class="code-snippet">
+                                    <code>
+                                        // Middleware de autenticación<br>
+                                        app.use('/api', authenticateToken);<br><br>
+                                        // Rutas de usuarios<br>
+                                        app.get('/api/users', getUsers);<br>
+                                        app.post('/api/users', createUser);<br>
+                                        app.put('/api/users/:id', updateUser);
+                                    </code>
+                                </div>
+                            </div>
+                            
+                            <div class="api-section">
+                                <h4>Manejo de Errores</h4>
+                                <div class="error-flow">
+                                    <div class="error-step">Validación de Entrada</div>
+                                    <div class="error-step">Try-Catch Blocks</div>
+                                    <div class="error-step">Error Middleware</div>
+                                    <div class="error-step">Respuesta JSON</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-layer">
+                        <h3>💼 Capa de Lógica de Negocio</h3>
+                        <div class="business-logic">
+                            <div class="logic-component">
+                                <h4>Servicios</h4>
+                                <ul>
+                                    <li>UserService.js</li>
+                                    <li>AuthService.js</li>
+                                    <li>PaymentService.js</li>
+                                    <li>EmailService.js</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="logic-component">
+                                <h4>Validaciones</h4>
+                                <div class="validation-example">
+                                    <code>
+                                        const validateUser = (userData) => {<br>
+                                        &nbsp;&nbsp;if (!userData.email) {<br>
+                                        &nbsp;&nbsp;&nbsp;&nbsp;throw new Error('Email requerido');<br>
+                                        &nbsp;&nbsp;}<br>
+                                        &nbsp;&nbsp;// Más validaciones...<br>
+                                        };
+                                    </code>
+                                </div>
+                            </div>
+                            
+                            <div class="logic-component">
+                                <h4>Autenticación JWT</h4>
+                                <div class="auth-flow">
+                                    <div class="auth-step">Login → Verificar Credenciales</div>
+                                    <div class="auth-step">Generar Token JWT</div>
+                                    <div class="auth-step">Enviar Token al Cliente</div>
+                                    <div class="auth-step">Validar Token en Requests</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="arch-layer">
+                        <h3>🗄️ Capa de Datos</h3>
+                        <div class="data-layer">
+                            <div class="db-section">
+                                <h4>MongoDB con Mongoose</h4>
+                                <div class="schema-example">
+                                    <code>
+                                        const userSchema = new Schema({<br>
+                                        &nbsp;&nbsp;name: { type: String, required: true },<br>
+                                        &nbsp;&nbsp;email: { type: String, unique: true },<br>
+                                        &nbsp;&nbsp;password: { type: String, select: false },<br>
+                                        &nbsp;&nbsp;createdAt: { type: Date, default: Date.now }<br>
+                                        });
+                                    </code>
+                                </div>
+                            </div>
+                            
+                            <div class="db-section">
+                                <h4>Operaciones CRUD</h4>
+                                <div class="crud-operations">
+                                    <div class="crud-item">CREATE → Model.create()</div>
+                                    <div class="crud-item">READ → Model.find()</div>
+                                    <div class="crud-item">UPDATE → Model.findByIdAndUpdate()</div>
+                                    <div class="crud-item">DELETE → Model.findByIdAndDelete()</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 19: Herramientas y Frameworks -->
+        <div class="slide" data-slide="19">
+            <div class="slide-content">
+                <h1>Herramientas y Frameworks Esenciales</h1>
+                <div class="tools-grid">
+                    <div class="tool-category">
+                        <h3>🎨 Frontend Frameworks</h3>
+                        <div class="framework-list">
+                            <div class="framework-item react">
+                                <div class="framework-icon">⚛️</div>
+                                <div class="framework-info">
+                                    <h4>React</h4>
+                                    <p>Biblioteca para interfaces de usuario</p>
+                                    <span class="popularity">★★★★★</span>
+                                </div>
+                            </div>
+                            <div class="framework-item vue">
+                                <div class="framework-icon">🟢</div>
+                                <div class="framework-info">
+                                    <h4>Vue.js</h4>
+                                    <p>Framework progresivo y fácil de aprender</p>
+                                    <span class="popularity">★★★★☆</span>
+                                </div>
+                            </div>
+                            <div class="framework-item angular">
+                                <div class="framework-icon">🅰️</div>
+                                <div class="framework-info">
+                                    <h4>Angular</h4>
+                                    <p>Framework completo para aplicaciones enterprise</p>
+                                    <span class="popularity">★★★☆☆</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tool-category">
+                        <h3>⚙️ Backend Frameworks</h3>
+                        <div class="framework-list">
+                            <div class="framework-item express">
+                                <div class="framework-icon">🚂</div>
+                                <div class="framework-info">
+                                    <h4>Express.js</h4>
+                                    <p>Framework web minimalista para Node.js</p>
+                                    <span class="popularity">★★★★★</span>
+                                </div>
+                            </div>
+                            <div class="framework-item fastify">
+                                <div class="framework-icon">⚡</div>
+                                <div class="framework-info">
+                                    <h4>Fastify</h4>
+                                    <p>Framework rápido y eficiente</p>
+                                    <span class="popularity">★★★☆☆</span>
+                                </div>
+                            </div>
+                            <div class="framework-item nest">
+                                <div class="framework-icon">🏠</div>
+                                <div class="framework-info">
+                                    <h4>NestJS</h4>
+                                    <p>Framework escalable con TypeScript</p>
+                                    <span class="popularity">★★★★☆</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tool-category">
+                        <h3>🗄️ Bases de Datos</h3>
+                        <div class="database-comparison">
+                            <div class="db-item">
+                                <h4>MongoDB</h4>
+                                <div class="db-pros">
+                                    <span class="pro">✅ Flexible (NoSQL)</span>
+                                    <span class="pro">✅ JSON nativo</span>
+                                    <span class="pro">✅ Escalabilidad horizontal</span>
+                                </div>
+                            </div>
+                            <div class="db-item">
+                                <h4>PostgreSQL</h4>
+                                <div class="db-pros">
+                                    <span class="pro">✅ ACID compliant</span>
+                                    <span class="pro">✅ Consultas complejas</span>
+                                    <span class="pro">✅ Integridad referencial</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tool-category">
+                        <h3>🛠️ Herramientas de Desarrollo</h3>
+                        <div class="dev-tools-grid">
+                            <div class="dev-tool">
+                                <h4>📦 NPM/Yarn</h4>
+                                <p>Gestión de paquetes</p>
+                            </div>
+                            <div class="dev-tool">
+                                <h4>🔧 Webpack/Vite</h4>
+                                <p>Bundlers y build tools</p>
+                            </div>
+                            <div class="dev-tool">
+                                <h4>🧪 Jest/Mocha</h4>
+                                <p>Testing frameworks</p>
+                            </div>
+                            <div class="dev-tool">
+                                <h4>🐳 Docker</h4>
+                                <p>Containerización</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 20: Arquitectura Full Stack Integrada -->
+        <div class="slide" data-slide="20">
+            <div class="slide-content">
+                <h1>Arquitectura Full Stack: Flujo Completo</h1>
+                <div class="architecture-flow">
+                    <svg width="100%" height="400" viewBox="0 0 800 400">
+                        <!-- Cliente/Browser -->
+                        <rect x="50" y="50" width="150" height="80" fill="#61DAFB" rx="10"/>
+                        <text x="125" y="75" text-anchor="middle" fill="black" font-weight="bold">Frontend</text>
+                        <text x="125" y="95" text-anchor="middle" fill="black" font-size="12">React/Vue/Angular</text>
+                        <text x="125" y="110" text-anchor="middle" fill="black" font-size="12">JavaScript</text>
+                        
+                        <!-- API Gateway -->
+                        <rect x="300" y="50" width="150" height="80" fill="#68217A" rx="10"/>
+                        <text x="375" y="75" text-anchor="middle" fill="white" font-weight="bold">API Layer</text>
+                        <text x="375" y="95" text-anchor="middle" fill="white" font-size="12">Express.js</text>
+                        <text x="375" y="110" text-anchor="middle" fill="white" font-size="12">REST/GraphQL</text>
+                        
+                        <!-- Backend Services -->
+                        <rect x="550" y="50" width="150" height="80" fill="#339933" rx="10"/>
+                        <text x="625" y="75" text-anchor="middle" fill="white" font-weight="bold">Backend</text>
+                        <text x="625" y="95" text-anchor="middle" fill="white" font-size="12">Node.js</text>
+                        <text x="625" y="110" text-anchor="middle" fill="white" font-size="12">Business Logic</text>
+                        
+                        <!-- Database -->
+                        <rect x="300" y="250" width="150" height="80" fill="#4DB33D" rx="10"/>
+                        <text x="375" y="275" text-anchor="middle" fill="white" font-weight="bold">Database</text>
+                        <text x="375" y="295" text-anchor="middle" fill="white" font-size="12">MongoDB</text>
+                        <text x="375" y="310" text-anchor="middle" fill="white" font-size="12">PostgreSQL</text>
+                        
+                        <!-- External APIs -->
+                        <rect x="550" y="250" width="150" height="80" fill="#FF6B6B" rx="10"/>
+                        <text x="625" y="275" text-anchor="middle" fill="white" font-weight="bold">External APIs</text>
+                        <text x="625" y="295" text-anchor="middle" fill="white" font-size="12">Payment</text>
+                        <text x="625" y="310" text-anchor="middle" fill="white" font-size="12">Social Media</text>
+                        
+                        <!-- Arrows -->
+                        <defs>
+                            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                                <polygon points="0 0, 10 3.5, 0 7" fill="#333" />
+                            </marker>
+                        </defs>
+                        
+                        <!-- Frontend to API -->
+                        <line x1="200" y1="90" x2="300" y2="90" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <text x="250" y="85" text-anchor="middle" font-size="12" fill="#000000" font-weight="bold">HTTP Requests</text>
+                        
+                        <!-- API to Backend -->
+                        <line x1="450" y1="90" x2="550" y2="90" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <text x="500" y="85" text-anchor="middle" font-size="12" fill="#000000" font-weight="bold">Function Calls</text>
+                        
+                        <!-- Backend to Database -->
+                        <line x1="625" y1="130" x2="625" y2="180" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <line x1="625" y1="180" x2="450" y2="250" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <text x="540" y="200" text-anchor="middle" font-size="12" fill="#000000" font-weight="bold">Queries</text>
+                        
+                        <!-- Backend to External APIs -->
+                        <line x1="625" y1="130" x2="625" y2="250" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+                        <text x="640" y="190" text-anchor="start" font-size="12" fill="#000000" font-weight="bold">API Calls</text>
+                        
+                        <!-- Return arrows -->
+                        <line x1="300" y1="110" x2="200" y2="110" stroke="#666" stroke-width="1" stroke-dasharray="5,5" marker-end="url(#arrowhead)"/>
+                        <line x1="550" y1="110" x2="450" y2="110" stroke="#666" stroke-width="1" stroke-dasharray="5,5" marker-end="url(#arrowhead)"/>
+                    </svg>
+                </div>
+                
+                <div class="flow-explanation">
+                    <div class="flow-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Usuario Interactúa</h4>
+                            <p>El usuario hace clic, escribe o navega en la interfaz React/Vue/Angular</p>
+                        </div>
+                    </div>
+                    <div class="flow-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Petición HTTP</h4>
+                            <p>El frontend envía una petición HTTP (GET, POST, PUT, DELETE) a la API</p>
+                        </div>
+                    </div>
+                    <div class="flow-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Procesamiento Backend</h4>
+                            <p>Node.js procesa la lógica de negocio, validaciones y autenticación</p>
+                        </div>
+                    </div>
+                    <div class="flow-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Acceso a Datos</h4>
+                            <p>Se consulta la base de datos y/o APIs externas según sea necesario</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 21: Mejores Prácticas - Arquitectura y Seguridad -->
+        <div class="slide" data-slide="21">
+            <div class="slide-content">
+                <h1>Mejores Prácticas: Arquitectura y Seguridad</h1>
+                <div class="best-practices">
+                    <div class="practice-section">
+                        <h3>🏗️ Arquitectura y Estructura</h3>
+                        <div class="practice-grid">
+                            <div class="practice-item">
+                                <h4>Separación de Responsabilidades</h4>
+                                <ul>
+                                    <li>Controllers (Rutas)</li>
+                                    <li>Services (Lógica de negocio)</li>
+                                    <li>Models (Datos)</li>
+                                    <li>Middlewares (Funciones transversales)</li>
+                                </ul>
+                            </div>
+                            <div class="practice-item">
+                                <h4>Estructura de Carpetas</h4>
+                                <div class="folder-structure">
+                                    <code>
+                                        src/<br>
+                                        ├── controllers/<br>
+                                        ├── services/<br>
+                                        ├── models/<br>
+                                        ├── middlewares/<br>
+                                        ├── routes/<br>
+                                        └── utils/
+                                    </code>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="practice-section">
+                        <h3>🔒 Seguridad</h3>
+                        <div class="security-practices">
+                            <div class="security-item">
+                                <h4>Autenticación JWT</h4>
+                                <p>Tokens seguros con expiración</p>
+                            </div>
+                            <div class="security-item">
+                                <h4>Validación de Datos</h4>
+                                <p>Sanitización y validación de entrada</p>
+                            </div>
+                            <div class="security-item">
+                                <h4>HTTPS y CORS</h4>
+                                <p>Comunicación segura y control de acceso</p>
+                            </div>
+                            <div class="security-item">
+                                <h4>Variables de Entorno</h4>
+                                <p>Configuración sensible en .env</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 22: Mejores Prácticas - Performance y Testing -->
+        <div class="slide" data-slide="22">
+            <div class="slide-content">
+                <h1>Mejores Prácticas: Performance y Testing</h1>
+                <div class="best-practices">
+                    <div class="practice-section">
+                        <h3>⚡ Performance</h3>
+                        <div class="performance-tips">
+                            <div class="tip-item">
+                                <h4>Frontend</h4>
+                                <ul>
+                                    <li>Code Splitting</li>
+                                    <li>Lazy Loading</li>
+                                    <li>Memoización</li>
+                                    <li>Optimización de imágenes</li>
+                                </ul>
+                            </div>
+                            <div class="tip-item">
+                                <h4>Backend</h4>
+                                <ul>
+                                    <li>Caching (Redis)</li>
+                                    <li>Indexación de BD</li>
+                                    <li>Paginación</li>
+                                    <li>Compresión gzip</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="practice-section">
+                        <h3>🧪 Testing</h3>
+                        <div class="testing-pyramid">
+                            <div class="test-level">
+                                <h4>E2E Tests</h4>
+                                <p>Cypress, Playwright</p>
+                            </div>
+                            <div class="test-level">
+                                <h4>Integration Tests</h4>
+                                <p>Supertest, Testing Library</p>
+                            </div>
+                            <div class="test-level">
+                                <h4>Unit Tests</h4>
+                                <p>Jest, Vitest</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 23: Conclusiones y Próximos Pasos -->
+        <div class="slide" data-slide="23">
+            <div class="slide-content">
+                <h1>Conclusiones y Próximos Pasos</h1>
+                <div class="conclusions">
+                    <div class="conclusion-section">
+                        <h3>🎯 Puntos Clave</h3>
+                        <div class="key-points">
+                            <div class="conclusion-item">
+                                <i class="fas fa-check-circle"></i>
+                                <p><strong>Un solo lenguaje:</strong> JavaScript permite desarrollo full stack unificado</p>
+                            </div>
+                            <div class="conclusion-item">
+                                <i class="fas fa-check-circle"></i>
+                                <p><strong>Ecosistema maduro:</strong> Amplia variedad de frameworks y herramientas</p>
+                            </div>
+                            <div class="conclusion-item">
+                                <i class="fas fa-check-circle"></i>
+                                <p><strong>Alta demanda:</strong> Gran oportunidad en el mercado laboral</p>
+                            </div>
+                            <div class="conclusion-item">
+                                <i class="fas fa-check-circle"></i>
+                                <p><strong>Comunidad activa:</strong> Soporte continuo y evolución constante</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="conclusion-section">
+                        <h3>🚀 Próximos Pasos Recomendados</h3>
+                        <div class="next-steps">
+                            <div class="step-card">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Dominar los Fundamentos</h4>
+                                    <p>JavaScript ES6+, HTML5, CSS3</p>
+                                </div>
+                            </div>
+                            <div class="step-card">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Elegir un Framework Frontend</h4>
+                                    <p>React, Vue.js o Angular</p>
+                                </div>
+                            </div>
+                            <div class="step-card">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Aprender Node.js y Express</h4>
+                                    <p>Backend con JavaScript</p>
+                                </div>
+                            </div>
+                            <div class="step-card">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h4>Bases de Datos</h4>
+                                    <p>MongoDB o PostgreSQL</p>
+                                </div>
+                            </div>
+                            <div class="step-card">
+                                <div class="step-number">5</div>
+                                <div class="step-content">
+                                    <h4>Construir Proyectos</h4>
+                                    <p>Portfolio con aplicaciones completas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="conclusion-section">
+                        <h3>📚 Recursos de Aprendizaje</h3>
+                        <div class="resources">
+                            <div class="resource-category">
+                                <h4>Documentación Oficial</h4>
+                                <ul>
+                                    <li>MDN Web Docs</li>
+                                    <li>React Documentation</li>
+                                    <li>Node.js Docs</li>
+                                </ul>
+                            </div>
+                            <div class="resource-category">
+                                <h4>Plataformas de Práctica</h4>
+                                <ul>
+                                    <li>FreeCodeCamp</li>
+                                    <li>Codecademy</li>
+                                    <li>The Odin Project</li>
+                                </ul>
+                            </div>
+                            <div class="resource-category">
+                                <h4>Comunidades</h4>
+                                <ul>
+                                    <li>Stack Overflow</li>
+                                    <li>GitHub</li>
+                                    <li>Discord/Reddit</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="final-message">
+                    <h2>¡Gracias por su atención!</h2>
+                    <p>¿Preguntas o comentarios?</p>
+                    <div class="contact-info">
+                        <span>📧 contacto@ejemplo.com</span>
+                        <span>🌐 github.com/usuario</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+                        <i class="fas fa-check-circle"></i>
+                        <p>Comunidad activa y recursos abundantes</p>
+                    </div>
+                    <div class="conclusion-item">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Existen múltiples stacks, cada uno con sus ventajas específicas</p>
+                    </div>
+                </div>
+                <div class="final-message">
+                    <h2>¡Gracias por su atención!</h2>
+                    <p>¿Preguntas?</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn prev-btn" onclick="previousSlide()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="slide-counter">
+                <span class="current-slide">1</span> / <span class="total-slides">23</span>
+            </div>
+            <button class="nav-btn next-btn" onclick="nextSlide()">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
